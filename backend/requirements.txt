@@ -6,4 +6,4 @@ email-validator==2.4.0
 python-jose==3.5.0
 pytest==9.2.0
 
-psycopg[binary]==3.2.9
+psycopg[binary]==3.3.2
